@@ -1,0 +1,35 @@
+{
+    "tasks": [
+        {
+            "label": "Build project",
+            "command": "gcc",
+            "args": [
+                "src/*.c",
+                "src/Scratch_c/*.c",
+                "src/Scratch_c/Dictionaries/*.c",
+                "-I",
+                "Dependencies/Raylib/include",
+                "-I",
+                "Dependencies/Raylib-Nuklear",
+                "-I",
+                "Dependencies/Nuklear",
+                "-L",
+                "Dependencies/Raylib/lib",
+                "-g",
+                "-Wall",
+                "-fdiagnostics-color=auto",
+                "-O0",
+                "-lraylib",
+                "-lgdi32",
+                "-lwinmm",
+                "-o",
+                "App"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "version": "2.0.0"
+}

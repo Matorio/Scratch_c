@@ -1,0 +1,13 @@
+{
+    "configurations": [
+        {
+            "name": "Win",
+            "includePath": [
+                "Dependencies/Raylib/include",
+                "Dependencies/Raylib-Nuklear",
+                "Dependencies/Nuklear"
+            ]
+        }
+    ],
+    "version": 4
+}
